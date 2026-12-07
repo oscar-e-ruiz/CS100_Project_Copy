@@ -1,0 +1,31 @@
+MEDICAL|My dad is clutching his chest and sweating. He says his left arm is numb.
+MEDICAL|My toddler is choking on a grape and can't breathe. His lips are turning blue.
+MEDICAL|My wife is in labor and the baby's head is showing. We can't get to the hospital.
+MEDICAL|My mom's face is drooping on one side and her speech is slurred. It just started.
+MEDICAL|My son ate peanuts and his face is swelling. He's wheezing and can't catch his breath.
+MEDICAL|I cut my hand badly and the bleeding won't stop. The towel is soaked and I feel faint.
+MEDICAL|My roommate took too many sleeping pills. He won't wake up and is barely breathing.
+MEDICAL|My grandpa fell down the stairs. He's awake, but his leg is bent the wrong way.
+MEDICAL|A man collapsed at the gym and is shaking all over. He's been seizing for minutes.
+MEDICAL|My daughter has asthma and her inhaler isn't helping. She's gasping and can't speak.
+FIREFIGHTERS|Flames are shooting out of my neighbor's kitchen window and the roof is catching fire.
+FIREFIGHTERS|There's a wildfire in the hills behind our street, and it's moving toward the houses.
+FIREFIGHTERS|My car's engine is on fire. I'm out of the car and standing safely on the sidewalk.
+FIREFIGHTERS|I smell strong gas in my apartment hallway. It gets stronger near the stove.
+FIREFIGHTERS|Thick black smoke is pouring out of the restaurant next door. Everyone is already outside.
+FIREFIGHTERS|A tanker truck is leaking a strong-smelling chemical onto the road. The driver is out and fine.
+FIREFIGHTERS|My smoke alarm is going off and I can see flames in the garage.
+FIREFIGHTERS|Lightning hit a tree and it's burning right next to our house.
+FIREFIGHTERS|A dumpster behind the grocery store is on fire and the flames keep getting bigger.
+FIREFIGHTERS|Sparks and flames are coming out of the power box on the side of my house.
+POLICE|Someone is breaking into my house right now. I'm hiding in the bedroom closet.
+POLICE|A man just robbed the convenience store at gunpoint and ran off. Nobody was hurt.
+POLICE|My neighbors are screaming and throwing things at each other. I can hear glass breaking.
+POLICE|Someone just smashed my car window and stole my laptop. They ran off down the street.
+POLICE|A group of people is spray-painting graffiti all over the school building right now.
+POLICE|A large crowd is fighting in the street outside the bar. People are throwing bottles.
+POLICE|A stranger keeps trying to open my car door in the parking lot while I'm inside.
+POLICE|Someone is trespassing in our backyard and refuses to leave. He's yelling at us.
+POLICE|A drunk driver is swerving all over the road and nearly hit me. He's still driving.
+POLICE|My ex keeps showing up at my door and won't leave. He's banging on it and threatening me.
+
